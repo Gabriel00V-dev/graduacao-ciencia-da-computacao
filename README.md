@@ -13,6 +13,15 @@ Sou [Gabriel Vasconcelos](https://github.com/Gabriel00V-dev). O repositório est
 ## Conteúdo
 
 <!-- INDICE:INICIO -->
+### [1º ano (2023)](1-ano-2023/)
+
+Lógica de programação e C++.
+
+| Tema | O que tem | Tecnologias |
+|---|---|---|
+| [Fundamentos de programação](1-ano-2023/01-fundamentos/) | Primeiros algoritmos em C++: laços, condicionais, recursão e entrada de dados. *(em publicação)* | C++ |
+
+**Publicação:** 5 de 333 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
