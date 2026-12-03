@@ -21,7 +21,7 @@ Lógica de programação e C++.
 |---|---|---|
 | [Fundamentos de programação](1-ano-2023/01-fundamentos/) | Primeiros algoritmos em C++: laços, condicionais, recursão e entrada de dados. *(em publicação)* | C++ |
 
-**Publicação:** 5 de 333 arquivos.
+**Publicação:** 10 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
