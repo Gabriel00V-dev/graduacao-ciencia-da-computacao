@@ -1,0 +1,23 @@
+# Compilados
+*.exe
+*.o
+*.class
+__pycache__/
+build/
+dist/
+
+# Dependências e ambientes
+node_modules/
+.venv/
+.angular/
+
+# Segredos e bancos locais
+.env
+*.db
+
+# Editores e sistema
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db
+.DS_Store
