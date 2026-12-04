@@ -7,5 +7,6 @@ Lógica de programação e C++.
 <!-- INDICE:INICIO -->
 | Tema | O que tem | Tecnologias |
 |---|---|---|
-| [Fundamentos de programação](01-fundamentos/) | Primeiros algoritmos em C++: laços, condicionais, recursão e entrada de dados. *(em publicação)* | C++ |
+| [Fundamentos de programação](01-fundamentos/) | Primeiros algoritmos em C++: laços, condicionais, recursão e entrada de dados. | C++ |
+| [Vetores](02-vetores/) | Leitura, busca, ordenação e transformação de vetores, com pequenos cadastros em menu. *(em publicação)* | C++ |
 <!-- INDICE:FIM -->

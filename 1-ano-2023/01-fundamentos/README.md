@@ -21,4 +21,8 @@ Compile com `g++ arquivo.cpp -o programa` e execute `./programa`. Os primeiros e
 - [08-palindromo.cpp](08-palindromo.cpp)
 - [09-simulador-de-dado.cpp](09-simulador-de-dado.cpp)
 - [10-jogo-de-adivinhacao.cpp](10-jogo-de-adivinhacao.cpp)
+- [11-votacao-da-turma.cpp](11-votacao-da-turma.cpp)
+- [12-situacao-dos-alunos.cpp](12-situacao-dos-alunos.cpp)
+- [13-media-de-cinco-notas.cpp](13-media-de-cinco-notas.cpp)
+- [14-estatisticas-de-selecoes.cpp](14-estatisticas-de-selecoes.cpp)
 <!-- INDICE:FIM -->
