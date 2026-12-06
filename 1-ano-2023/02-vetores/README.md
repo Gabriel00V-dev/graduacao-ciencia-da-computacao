@@ -25,4 +25,10 @@ Compile com `g++ arquivo.cpp -o programa` e execute `./programa`. Os primeiros e
 - [12-salarios-com-menu.cpp](12-salarios-com-menu.cpp)
 - [13-programa-de-milhagem.cpp](13-programa-de-milhagem.cpp)
 - [14-controle-de-estoque.cpp](14-controle-de-estoque.cpp)
+- [15-inverter-vetor.cpp](15-inverter-vetor.cpp)
+- [16-soma-por-posicao.cpp](16-soma-por-posicao.cpp)
+- [17-separar-pares-e-impares.cpp](17-separar-pares-e-impares.cpp)
+- [18-remover-duplicados.cpp](18-remover-duplicados.cpp)
+- [19-maior-diferenca-consecutiva.cpp](19-maior-diferenca-consecutiva.cpp)
+- [20-vetor-de-contagem.cpp](20-vetor-de-contagem.cpp)
 <!-- INDICE:FIM -->

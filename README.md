@@ -20,9 +20,10 @@ Lógica de programação e C++.
 | Tema | O que tem | Tecnologias |
 |---|---|---|
 | [Fundamentos de programação](1-ano-2023/01-fundamentos/) | Primeiros algoritmos em C++: laços, condicionais, recursão e entrada de dados. | C++ |
-| [Vetores](1-ano-2023/02-vetores/) | Leitura, busca, ordenação e transformação de vetores, com pequenos cadastros em menu. *(em publicação)* | C++ |
+| [Vetores](1-ano-2023/02-vetores/) | Leitura, busca, ordenação e transformação de vetores, com pequenos cadastros em menu. | C++ |
+| [Matrizes](1-ano-2023/03-matrizes/) | Diagonais, triângulos, comparação e multiplicação de matrizes. *(em publicação)* | C++ |
 
-**Publicação:** 28 de 356 arquivos.
+**Publicação:** 37 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
