@@ -16,4 +16,13 @@ Compile com `g++ arquivo.cpp -o programa` e execute `./programa`. Os primeiros e
 - [03-cadastro-de-produtos.cpp](03-cadastro-de-produtos.cpp)
 - [04-vetor-de-fatoriais.cpp](04-vetor-de-fatoriais.cpp)
 - [05-controle-de-cheques.cpp](05-controle-de-cheques.cpp)
+- [06-estatisticas-do-vetor.cpp](06-estatisticas-do-vetor.cpp)
+- [07-transformacao-por-indice.cpp](07-transformacao-por-indice.cpp)
+- [08-intercalar-vetores.cpp](08-intercalar-vetores.cpp)
+- [09-comparacao-com-a-media.cpp](09-comparacao-com-a-media.cpp)
+- [10-notas-de-candidatos.cpp](10-notas-de-candidatos.cpp)
+- [11-media-ponderada-com-menu.cpp](11-media-ponderada-com-menu.cpp)
+- [12-salarios-com-menu.cpp](12-salarios-com-menu.cpp)
+- [13-programa-de-milhagem.cpp](13-programa-de-milhagem.cpp)
+- [14-controle-de-estoque.cpp](14-controle-de-estoque.cpp)
 <!-- INDICE:FIM -->
