@@ -9,5 +9,7 @@ Lógica de programação e C++.
 |---|---|---|
 | [Fundamentos de programação](01-fundamentos/) | Primeiros algoritmos em C++: laços, condicionais, recursão e entrada de dados. | C++ |
 | [Vetores](02-vetores/) | Leitura, busca, ordenação e transformação de vetores, com pequenos cadastros em menu. | C++ |
-| [Matrizes](03-matrizes/) | Diagonais, triângulos, comparação e multiplicação de matrizes. *(em publicação)* | C++ |
+| [Matrizes](03-matrizes/) | Diagonais, triângulos, comparação e multiplicação de matrizes. | C++ |
+| [Strings](04-strings/) | Comparação, inversão, concatenação e abreviação de textos. | C++ |
+| [Funções e structs](05-funcoes-e-structs/) | Modularização com funções e primeiros registros com `struct`. *(em publicação)* | C++ |
 <!-- INDICE:FIM -->

@@ -23,4 +23,6 @@ Compile com `g++ arquivo.cpp -o programa` e execute `./programa`. Os primeiros e
 - [10-combinacao-linear.cpp](10-combinacao-linear.cpp)
 - [11-produto-4x2-por-2x4.cpp](11-produto-4x2-por-2x4.cpp)
 - [12-consultar-elemento-do-produto.cpp](12-consultar-elemento-do-produto.cpp)
+- [13-diagonais-do-produto.cpp](13-diagonais-do-produto.cpp)
+- [14-soma-das-diagonais-nxn.cpp](14-soma-das-diagonais-nxn.cpp)
 <!-- INDICE:FIM -->
