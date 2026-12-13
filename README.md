@@ -25,9 +25,10 @@ Lógica de programação e C++.
 | [Strings](1-ano-2023/04-strings/) | Comparação, inversão, concatenação e abreviação de textos. | C++ |
 | [Funções e structs](1-ano-2023/05-funcoes-e-structs/) | Modularização com funções e primeiros registros com `struct`. | C++ |
 | [Ponteiros e alocação dinâmica](1-ano-2023/06-ponteiros-e-alocacao-dinamica/) | Endereços de memória, `new`/`delete` e vetores que crescem em tempo de execução. | C++ |
-| [Manipulação de arquivos](1-ano-2023/07-arquivos/) | Gravação e leitura de arquivos texto e binários. *(em publicação)* | C++ |
+| [Manipulação de arquivos](1-ano-2023/07-arquivos/) | Gravação e leitura de arquivos texto e binários. | C++ |
+| [Projetos do 1º ano](1-ano-2023/08-projetos/) | Aplicações de console que juntam structs, funções, menus e arquivos. *(em publicação)* | C++ |
 
-**Publicação:** 73 de 356 arquivos.
+**Publicação:** 82 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
