@@ -14,4 +14,8 @@ Compile com `g++ arquivo.cpp -o programa` e execute `./programa`. Os primeiros e
 - [campo-minado.cpp](campo-minado.cpp)
 - [locadora-de-veiculos.cpp](locadora-de-veiculos.cpp)
 - [consultorio-medico.cpp](consultorio-medico.cpp)
+- [estoque-de-supermercado.cpp](estoque-de-supermercado.cpp)
+- [venda-de-ingressos.cpp](venda-de-ingressos.cpp)
+- [cadastro-de-clientes-em-arquivo.cpp](cadastro-de-clientes-em-arquivo.cpp)
+- [colecao-de-moda.cpp](colecao-de-moda.cpp)
 <!-- INDICE:FIM -->
