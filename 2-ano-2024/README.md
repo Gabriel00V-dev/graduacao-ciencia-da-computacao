@@ -7,5 +7,5 @@ Estruturas de dados, Java e ordenação.
 <!-- INDICE:INICIO -->
 | Tema | O que tem | Tecnologias |
 |---|---|---|
-| [Passagem de parâmetros e ponteiros](01-passagem-de-parametros-e-ponteiros/) | Valor, referência, ponteiro e escopo de variáveis: a base para as estruturas dinâmicas. *(em publicação)* | C++ |
+| [Passagem de parâmetros e ponteiros](01-passagem-de-parametros-e-ponteiros/) | Valor, referência, ponteiro e escopo de variáveis: a base para as estruturas dinâmicas. | C++ |
 <!-- INDICE:FIM -->
