@@ -35,8 +35,9 @@ Estruturas de dados, Java e ordenação.
 | Tema | O que tem | Tecnologias |
 |---|---|---|
 | [Passagem de parâmetros e ponteiros](2-ano-2024/01-passagem-de-parametros-e-ponteiros/) | Valor, referência, ponteiro e escopo de variáveis: a base para as estruturas dinâmicas. | C++ |
+| [Pilhas](2-ano-2024/02-pilhas/) | Estrutura LIFO aplicada a notas, textos e operações matemáticas. | C++ |
 
-**Publicação:** 99 de 356 arquivos.
+**Publicação:** 108 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
