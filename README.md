@@ -38,9 +38,10 @@ Estruturas de dados, Java e ordenação.
 | [Pilhas](2-ano-2024/02-pilhas/) | Estrutura LIFO aplicada a notas, textos e operações matemáticas. | C++ |
 | [Filas](2-ano-2024/03-filas/) | Estrutura FIFO em versões com STL, circular e encadeada. | C++ |
 | [Listas](2-ano-2024/04-listas/) | Listas com STL, lista duplamente encadeada e persistência de registros. | C++ |
-| [Java: condicionais](2-ano-2024/05-java-fundamentos/) | Primeiro contato com Java: entrada de dados, `switch` e faixas de valores. *(em publicação)* | Java |
+| [Java: condicionais](2-ano-2024/05-java-fundamentos/) | Primeiro contato com Java: entrada de dados, `switch` e faixas de valores. | Java |
+| [Java: cálculos e repetição](2-ano-2024/06-java-repeticao/) | Cálculos simples evoluindo para levantamentos com laços e vetores. *(em publicação)* | Java |
 
-**Publicação:** 125 de 356 arquivos.
+**Publicação:** 134 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios

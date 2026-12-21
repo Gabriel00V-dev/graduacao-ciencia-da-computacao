@@ -14,4 +14,7 @@ Com o JDK 17 ou superior: `java NomeDoArquivo.java`.
 - [AumentoPorCargo.java](AumentoPorCargo.java)
 - [MenuSalarial.java](MenuSalarial.java)
 - [ReajusteDeProduto.java](ReajusteDeProduto.java)
+- [ClassificacaoPorPesoEAltura.java](ClassificacaoPorPesoEAltura.java)
+- [CategoriaPorIdade.java](CategoriaPorIdade.java)
+- [MenuMatematico.java](MenuMatematico.java)
 <!-- INDICE:FIM -->
