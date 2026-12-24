@@ -40,8 +40,12 @@ Estruturas de dados, Java e ordenação.
 | [Listas](2-ano-2024/04-listas/) | Listas com STL, lista duplamente encadeada e persistência de registros. | C++ |
 | [Java: condicionais](2-ano-2024/05-java-fundamentos/) | Primeiro contato com Java: entrada de dados, `switch` e faixas de valores. | Java |
 | [Java: cálculos e repetição](2-ano-2024/06-java-repeticao/) | Cálculos simples evoluindo para levantamentos com laços e vetores. | Java |
+| [Java: sistema de hotel](2-ano-2024/07-java-sistema-de-hotel/) | Cadastro e reserva de quartos com orientação a objetos. | Java, POO |
+| [Algoritmos de ordenação](2-ano-2024/08-algoritmos-de-ordenacao/) | Selection, Insertion, Shell e Quick Sort, com medição de tempo de execução. | Java |
+| [Autômatos finitos](2-ano-2024/09-automatos/) | Interface gráfica que monta, valida e desenha autômatos. | Python, Tkinter |
+| [Sistema de saúde, versão 1](2-ano-2024/10-sistema-de-saude-v1/) | Trabalho em grupo: aplicação desktop para cadastrar e listar clínicas, médicos e pacientes e solicitar exames, com dados em arquivos texto. A ideia evoluiu depois para um aplicativo em React Native com API em Node.js, no repositório [Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6). *(em publicação)* | Java, Swing |
 
-**Publicação:** 144 de 356 arquivos.
+**Publicação:** 153 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
