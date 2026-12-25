@@ -45,7 +45,7 @@ Estruturas de dados, Java e ordenação.
 | [Autômatos finitos](2-ano-2024/09-automatos/) | Interface gráfica que monta, valida e desenha autômatos. | Python, Tkinter |
 | [Sistema de saúde, versão 1](2-ano-2024/10-sistema-de-saude-v1/) | Trabalho em grupo: aplicação desktop para cadastrar e listar clínicas, médicos e pacientes e solicitar exames, com dados em arquivos texto. A ideia evoluiu depois para um aplicativo em React Native com API em Node.js, no repositório [Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6). *(em publicação)* | Java, Swing |
 
-**Publicação:** 153 de 356 arquivos.
+**Publicação:** 162 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
