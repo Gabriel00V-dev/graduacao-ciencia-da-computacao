@@ -23,4 +23,7 @@ Em `src`: `javac -encoding UTF-8 -d ../out Telas/*.java Classes_e_Codigos/*.java
 - [src/Telas/TelaCadastros.java](src/Telas/TelaCadastros.java)
 - [src/Telas/TelaInicial.java](src/Telas/TelaInicial.java)
 - [src/Telas/TelaListar.java](src/Telas/TelaListar.java)
+- [src/Telas/TelaMenu.java](src/Telas/TelaMenu.java)
+- [src/Telas/TelaSolicitarExame.java](src/Telas/TelaSolicitarExame.java)
+- [src/Imagens/download.png](src/Imagens/download.png)
 <!-- INDICE:FIM -->

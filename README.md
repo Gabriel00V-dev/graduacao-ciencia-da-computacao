@@ -43,9 +43,10 @@ Estruturas de dados, Java e ordenação.
 | [Java: sistema de hotel](2-ano-2024/07-java-sistema-de-hotel/) | Cadastro e reserva de quartos com orientação a objetos. | Java, POO |
 | [Algoritmos de ordenação](2-ano-2024/08-algoritmos-de-ordenacao/) | Selection, Insertion, Shell e Quick Sort, com medição de tempo de execução. | Java |
 | [Autômatos finitos](2-ano-2024/09-automatos/) | Interface gráfica que monta, valida e desenha autômatos. | Python, Tkinter |
-| [Sistema de saúde, versão 1](2-ano-2024/10-sistema-de-saude-v1/) | Trabalho em grupo: aplicação desktop para cadastrar e listar clínicas, médicos e pacientes e solicitar exames, com dados em arquivos texto. A ideia evoluiu depois para um aplicativo em React Native com API em Node.js, no repositório [Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6). *(em publicação)* | Java, Swing |
+| [Sistema de saúde, versão 1](2-ano-2024/10-sistema-de-saude-v1/) | Trabalho em grupo: aplicação desktop para cadastrar e listar clínicas, médicos e pacientes e solicitar exames, com dados em arquivos texto. A ideia evoluiu depois para um aplicativo em React Native com API em Node.js, no repositório [Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6). | Java, Swing |
+| [Sistema de saúde, versão 2](2-ano-2024/11-sistema-de-saude-v2/) | Trabalho em grupo: telas refeitas, com fluxos separados para clínica e paciente e publicação de horários de atendimento. A ideia evoluiu depois para um aplicativo em React Native com API em Node.js, no repositório [Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6). *(em publicação)* | Java, Swing |
 
-**Publicação:** 162 de 356 arquivos.
+**Publicação:** 171 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
