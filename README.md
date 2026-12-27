@@ -44,9 +44,17 @@ Estruturas de dados, Java e ordenação.
 | [Algoritmos de ordenação](2-ano-2024/08-algoritmos-de-ordenacao/) | Selection, Insertion, Shell e Quick Sort, com medição de tempo de execução. | Java |
 | [Autômatos finitos](2-ano-2024/09-automatos/) | Interface gráfica que monta, valida e desenha autômatos. | Python, Tkinter |
 | [Sistema de saúde, versão 1](2-ano-2024/10-sistema-de-saude-v1/) | Trabalho em grupo: aplicação desktop para cadastrar e listar clínicas, médicos e pacientes e solicitar exames, com dados em arquivos texto. A ideia evoluiu depois para um aplicativo em React Native com API em Node.js, no repositório [Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6). | Java, Swing |
-| [Sistema de saúde, versão 2](2-ano-2024/11-sistema-de-saude-v2/) | Trabalho em grupo: telas refeitas, com fluxos separados para clínica e paciente e publicação de horários de atendimento. A ideia evoluiu depois para um aplicativo em React Native com API em Node.js, no repositório [Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6). *(em publicação)* | Java, Swing |
+| [Sistema de saúde, versão 2](2-ano-2024/11-sistema-de-saude-v2/) | Trabalho em grupo: telas refeitas, com fluxos separados para clínica e paciente e publicação de horários de atendimento. A ideia evoluiu depois para um aplicativo em React Native com API em Node.js, no repositório [Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6). | Java, Swing |
 
-**Publicação:** 171 de 356 arquivos.
+### [3º ano (2025)](3-ano-2025/)
+
+Desenvolvimento web e APIs.
+
+| Tema | O que tem | Tecnologias |
+|---|---|---|
+| [Site institucional](3-ano-2025/01-site-fabrica-de-bolos/) | Site estático de três páginas com HTML e CSS. | HTML, CSS |
+
+**Publicação:** 179 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios

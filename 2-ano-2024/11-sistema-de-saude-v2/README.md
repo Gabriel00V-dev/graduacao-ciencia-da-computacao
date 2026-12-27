@@ -17,4 +17,6 @@ Em `src`: `javac -encoding UTF-8 -d ../out Telas/*.java Codigos/*.java` e `java 
 - [src/Telas/TelaC01.java](src/Telas/TelaC01.java)
 - [src/Telas/TelaC02.java](src/Telas/TelaC02.java)
 - [src/Telas/TelaC04.java](src/Telas/TelaC04.java)
+- [src/Telas/TelaP01.java](src/Telas/TelaP01.java)
+- [src/Telas/TelaP02.java](src/Telas/TelaP02.java)
 <!-- INDICE:FIM -->
