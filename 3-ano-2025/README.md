@@ -8,4 +8,5 @@ Desenvolvimento web e APIs.
 | Tema | O que tem | Tecnologias |
 |---|---|---|
 | [Site institucional](01-site-fabrica-de-bolos/) | Site estático de três páginas com HTML e CSS. | HTML, CSS |
+| [Avaliação de bolos](02-avaliacao-de-bolos/) | Cadastro de usuário e avaliação de produtos com JavaScript puro. *(em publicação)* | HTML, CSS, JavaScript |
 <!-- INDICE:FIM -->

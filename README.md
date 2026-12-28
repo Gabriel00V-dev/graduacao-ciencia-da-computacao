@@ -53,8 +53,9 @@ Desenvolvimento web e APIs.
 | Tema | O que tem | Tecnologias |
 |---|---|---|
 | [Site institucional](3-ano-2025/01-site-fabrica-de-bolos/) | Site estático de três páginas com HTML e CSS. | HTML, CSS |
+| [Avaliação de bolos](3-ano-2025/02-avaliacao-de-bolos/) | Cadastro de usuário e avaliação de produtos com JavaScript puro. *(em publicação)* | HTML, CSS, JavaScript |
 
-**Publicação:** 179 de 356 arquivos.
+**Publicação:** 188 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
