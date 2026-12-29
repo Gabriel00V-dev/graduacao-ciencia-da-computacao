@@ -20,4 +20,12 @@ Abra `index.html` no navegador.
 - [bolodemorango.png](bolodemorango.png)
 - [bolomodelado.png](bolomodelado.png)
 - [bolorevelacao.png](bolorevelacao.png)
+- [boloverde.png](boloverde.png)
+- [fundo.jpeg](fundo.jpeg)
+- [home.html](home.html)
+- [index.html](index.html)
+- [rate.html](rate.html)
+- [register.html](register.html)
+- [script.js](script.js)
+- [style.css](style.css)
 <!-- INDICE:FIM -->

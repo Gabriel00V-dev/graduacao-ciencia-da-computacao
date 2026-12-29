@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Bolos do Bananilson</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Topo com usuário -->
+  <div style="display: flex; align-items: center; justify-content: center; margin: 20px; gap: 15px;">
+    <img id="user-pic" src="anonimo.png" width="60" height="60" style="border-radius: 50%; border: 2px solid pink;">
+    <span id="user-name" style="font-size: 1.5rem; font-weight: bold; color: #d63384;"></span>
+  </div>
+
+  <header><h1 style="text-align:center;">LISTA DE BOLOS PRÉ PRONTOS PARA AVALIAÇÃO DO CHEF BANANILSON</h1></header>
+
+  <!-- Container principal com duas colunas -->
+  <div class="main">
+    <!-- Coluna Esquerda -->
+    <div class="column">
+      <div class="cake-card">
+        <img src="bolodechocolate.png" alt="Bolo de Chocolate" class="bolo-img">
+        <div class="cake-info">
+          <h2>Bolo Explosão de Chocolate</h2>
+          <p>Um bolo de chocolate delicioso para as crianças de empanturrarem!</p>
+          <div class="star-average" id="avg_bolo_chocolate">⭐ 0.0</div>
+          <button onclick="evaluateCake('bolo_chocolate')">Avaliar</button>
+        </div>
+      </div>
+
+      <div class="cake-card">
+        <img src="bolodemorango.png" alt="Bolo de Morango" class="bolo-img">
+        <div class="cake-info">
+          <h2>Bolo Morango Feliz</h2>
+          <p>Muito fofo, perfeito para alegrar festas!</p>
+          <div class="star-average" id="avg_bolo_morango">⭐ 0.0</div>
+          <button onclick="evaluateCake('bolo_morango')">Avaliar</button>
+        </div>
+      </div>
+
+      <div class="cake-card">
+        <img src="bolobranco.png" alt="Bolo Branco" class="bolo-img">
+        <div class="cake-info">
+          <h2>Bolo Branco</h2>
+          <p>Um bolo comum mas com uma camada grossa e deliciosa de chantilly!</p>
+          <div class="star-average" id="avg_bolobranco">⭐ 0.0</div>
+          <button onclick="evaluateCake('bolobranco')">Avaliar</button>
+        </div>
+      </div>
+
+      <div class="cake-card">
+        <img src="bolobranco.png" alt="Bolo Personalizado" class="bolo-img">
+        <div class="cake-info">
+          <h2>Bolo Personalizado</h2>
+          <p>Aqui você pode adicionar o rosto de alguém ao bolo, deixando ele mais memorável!</p>
+          <div class="star-average" id="avg_bolobranco">⭐ 0.0</div>
+          <button onclick="evaluateCake('bolobranco')">Avaliar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Coluna Direita -->
+    <div class="column">
+      <div class="cake-card">
+        <img src="boloverde.png" alt="Bolo Verde" class="bolo-img">
+        <div class="cake-info">
+          <h2>Bolo Verde</h2>
+          <p>Simples, leve e perfeito, esse bolo é uma ótima opção fitness para os mais saudáveis!</p>
+          <div class="star-average" id="avg_boloverde">⭐ 0.0</div>
+          <button onclick="evaluateCake('boloverde')">Avaliar</button>
+        </div>
+      </div>
+
+      <div class="cake-card">
+        <img src="bolodecreme.png" alt="Bolo Cremoso" class="bolo-img">
+        <div class="cake-info">
+          <h2>Bolo Cremoso</h2>
+          <p>Muito cremoso e doce, a criançada se alegra comendo essa maravilha!</p>
+          <div class="star-average" id="avg_bolo_festa">⭐ 0.0</div>
+          <button onclick="evaluateCake('bolo_festa')">Avaliar</button>
+        </div>
+      </div>
+
+      <div class="cake-card">
+        <img src="bolomodelado.png" alt="Bolo Modelado" class="bolo-img">
+        <div class="cake-info">
+          <h2>Bolo Modelado</h2>
+          <p>Um tipo de bolo que é modelado de acordo com a pessoa ou objeto escolhido!</p>
+          <div class="star-average" id="avg_bolo_coco">⭐ 0.0</div>
+          <button onclick="evaluateCake('bolo_coco')">Avaliar</button>
+        </div>
+      </div>
+
+      <div class="cake-card">
+        <img src="bolorevelacao.png" alt="Bolo Revelação" class="bolo-img">
+        <div class="cake-info">
+          <h2>Bolo Revelação</h2>
+          <p>Um tipo de bolo feito exclusivamente para um chá de revelação!</p>
+          <div class="star-average" id="avg_bolo_laranja">⭐ 0.0</div>
+          <button onclick="evaluateCake('bolo_laranja')">Avaliar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="about.html" class="about-btn">Sobre</a>
+  <script src="script.js"></script>
+  <script>loadUserInfo();</script>
+  <script>loadAverages();</script>
+</body>
+</html>

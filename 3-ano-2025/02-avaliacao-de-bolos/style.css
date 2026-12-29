@@ -1,0 +1,164 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url('fundo.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+  
+  h1 {
+    text-align: center;
+    color: #d63384;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px pink;
+    text-align: center;
+  }
+  
+  form input, form button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #d63384;
+    border-radius: 5px;
+  }
+  
+  form button {
+    background: #d63384;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  a {
+    color: #d63384;
+    text-decoration: none;
+  }
+  
+  .main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+  }
+  
+  .column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 45%;
+  
+  }
+  
+  .cake-card {
+    position: relative; 
+   display: flex;
+   align-items: center;
+   background: white;
+    border: 2px solid #f8c4d6;
+    margin-bottom: 20px;
+    padding: 1rem;
+    padding-bottom: 3rem; 
+    border-radius: 10px;
+    box-shadow: 0 0 5px pink;
+  }
+  
+  .bolo-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 15px;
+  }
+  
+  .cake-info {
+    flex: 1;
+    position: relative;
+  }
+  
+  .cake-info h2 {
+    margin: 0 0 5px;
+    font-size: 1.2rem;
+    color: #d63384;
+  }
+  
+  .cake-info p {
+    margin: 0 0 5px;
+    font-size: 0.95rem;
+    color: #444;
+  }
+  
+  .cake-info button {
+    position: absolute;
+    right: 0;
+    bottom: 4;
+    margin: 0.5rem;
+    background-color: #d63384;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .cake-info button:hover {
+    background-color: #bd2c74;
+  }
+
+  .star-average {
+    font-size: 1rem;
+    color: #ffc107;
+  }  
+  
+  .img-placeholder {
+    background: #ffc0cb;
+    width:20%;
+    height: 150px;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-style: italic;
+  }
+  
+  .about-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #d63384;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .profile-img {
+    max-width: 200px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+  }
+  
+  #comment {
+    width: 100%;
+    height: 100px;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    resize: none;
+  }

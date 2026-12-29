@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Avaliar Bolo</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .stars input { display: none; }
+    .stars label {
+      float: right;
+      font-size: 30px;
+      color: #ccc;
+      transition: 0.3s;
+    }
+    .stars input:checked ~ label,
+    .stars label:hover,
+    .stars label:hover ~ label {
+      color: #ffc700;
+    }
+
+    #comment {
+      width: 100%;
+      height: 100px;
+      margin-top: 10px;
+      padding: 10px;
+      font-size: 1rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    #cake-img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 id="cake-title">Avaliação do Bolo</h1>
+    <img id="cake-img" src="" alt="Imagem do bolo">
+
+    <form onsubmit="submitReview(event)">
+      <div class="stars">
+        <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+        <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+        <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+        <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+        <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+      </div>
+
+      <textarea id="comment" placeholder="Deixe seu comentário..." required></textarea>
+      <button type="submit">Enviar Avaliação</button>
+    </form>
+
+    <hr>
+
+    <h2>Comentários:</h2>
+    <div id="review-list"></div>
+  </div>
+
+  <script>
+ const cakeMap = {
+  "bolo_chocolate": {
+    name: "Bolo Explosão de Chocolate",
+    img: "bolodechocolate.png"
+  },
+  "bolo_morango": {
+    name: "Bolo Morango Feliz",
+    img: "bolodemorango.png"
+  },
+  "boloverde": {
+    name: "Bolo Verde",
+    img: "boloverde.png"
+  },
+  "bolo_festa": {
+    name: "Bolo Cremoso",
+    img: "bolodecreme.png"
+  },
+  "bolo_coco": {
+    name: "Bolo Modelado",
+    img: "bolomodelado.png"
+  },
+  "bolo_laranja": {
+    name: "Bolo Revelação",
+    img: "bolorevelacao.png"
+  },
+  "bolobranco": {
+    name: "Bolo Branco",
+    img: "bolobranco.png"
+  },
+  "bolobranco": {
+    name: "Bolo Personalizado",
+    img: "bolobranco.png"
+  }
+};
+
+
+    const cakeId = sessionStorage.getItem("selectedCake") || "bolo_classico";
+    const cake = cakeMap[cakeId] || { name: "Bolo", img: "imgs/default-bolo.jpg" };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("cake-title").textContent = `Avaliação: ${cake.name}`;
+      document.getElementById("cake-img").src = cake.img;
+    });
+  </script>
+  <script src="script.js"></script>
+  <script>loadReviews();</script>
+</body>
+</html>
