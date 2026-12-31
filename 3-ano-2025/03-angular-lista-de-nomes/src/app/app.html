@@ -1,0 +1,138 @@
+<!-- container: cria uma caixa centralizada na tela. 
+     mt-5: adiciona uma margem (espaço) acima do bloco -->
+<div class="container mt-5">
+
+  <!-- h2: título principal.
+       mb-3: adiciona espaço abaixo do título.
+       text-center: centraliza o texto -->
+  <h2 class="mb-3 text-center">Lista de Nomes</h2>
+
+  <!-- Mostra o total de nomes cadastrados.
+       {{ nomes.length }}: expressão Angular para contar quantos nomes há no array "nomes" -->
+  <p class="text-center">Total de nomes: {{ nomes.length }}</p>
+</div>
+
+<!-- row: cria uma nova linha no grid do Bootstrap -->
+<div class="row mb-3">
+
+  <!-- col-md-6: ocupa metade da linha em telas médias ou maiores.
+       mb-2: adiciona espaço inferior -->
+  <div class="col-md-6 mb-2">
+    <!-- Campo de texto para digitar o nome
+         [(ngModel)]="novoNome": 
+         "ngModel" é uma diretiva do Angular que faz o *two-way data binding*, ou seja:
+         o que o usuário digita vai direto para a variável "novoNome" no código TypeScript -->
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Digite um nome"
+      [(ngModel)]="novoNome"
+    />
+  </div>
+
+  <!-- Botão para adicionar o nome à lista -->
+  <div class="col-md-3 mb-2">
+    <!-- class="btn btn-primary w-100": botão azul e ocupa 100% da largura da coluna.
+         (click)="adicionarNome()": evento de clique – chama a função "adicionarNome()" ao clicar.
+         [disabled]="!novoNome": desabilita o botão se "novoNome" estiver vazio. 
+         O "!" significa negação lógica (não tem valor). -->
+    <button
+      class="btn btn-primary w-100"
+      (click)="adicionarNome()"
+      [disabled]="!novoNome"
+    >
+      Adicionar
+    </button>
+  </div>
+
+  <!-- Botão para limpar todos os nomes da lista -->
+  <div class="col-md-3 mb-2">
+    <!-- (click)="limparLista()": executa a função que zera a lista.
+         [disabled]="nomes.length === 0": desativa o botão se a lista estiver vazia.
+         "===": operador de comparação (verifica se é exatamente igual a zero). -->
+    <button
+      class="btn btn-danger w-100"
+      (click)="limparLista()"
+      [disabled]="nomes.length === 0"
+    >
+      Limpar Lista
+    </button>
+  </div>
+</div>
+
+<!-- Linha para filtro de nomes e ordenação -->
+<div class="row mb-3">
+
+  <!-- Campo para digitar o texto de filtro -->
+  <div class="col-md-6 mb-2">
+    <!-- [(ngModel)]="filtro": liga o campo de texto à variável "filtro".
+         Serve para buscar nomes na lista em tempo real -->
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Filtrar nomes"
+      [(ngModel)]="filtro"
+    />
+  </div>
+
+  <!-- Botão para ordenar os nomes em ordem alfabética -->
+  <div class="col-md-6 mb-2">
+    <!-- (click)="ordenarLista()": chama a função que organiza os nomes de A a Z.
+         [disabled]="nomes.length === 0": desabilita o botão se não houver nomes -->
+    <button
+      class="btn btn-secondary w-100"
+      (click)="ordenarLista()"
+      [disabled]="nomes.length === 0"
+    >
+      Ordenar A-Z
+    </button>
+  </div>
+</div>
+
+<!-- Parte visual que exibe a lista de nomes cadastrados -->
+
+<!-- *ngIf="nomesFiltrados().length === 0": 
+     diretiva Angular que exibe este bloco somente se a função "nomesFiltrados()" retornar zero itens.
+     Ideal para mostrar uma mensagem amigável quando não há resultados -->
+<div class="row">
+  <div class="col" *ngIf="nomesFiltrados().length === 0">
+    <p class="alert alert-info text-center">Nenhum nome para exibir.</p>
+  </div>
+
+  <!-- Bloco exibido quando existem nomes para mostrar -->
+  <div class="col-12">
+    <div class="row">
+
+      <!-- *ngFor="let nome of nomesFiltrados(); let i = index": 
+           percorre cada item da lista retornada por "nomesFiltrados()".
+           "let nome" guarda o valor atual.
+           "let i = index" armazena o número do item (posição no array). -->
+      <div
+        class="col-md-4 mb-3"
+        *ngFor="let nome of nomesFiltrados(); let i = index"
+      >
+        <!-- Cada nome é exibido dentro de um card (cartão visual) -->
+        <div class="card">
+          <!-- d-flex justify-content-between align-items-center: 
+               alinha o nome à esquerda e o botão à direita horizontalmente -->
+          <div
+            class="card-body text-center d-flex justify-content-between align-items-center"
+          >
+            <!-- Mostra o nome -->
+            <span>{{ nome }}</span>
+
+            <!-- Botão de remoção individual.
+                 (click)="removerNome(i)": chama a função passando o índice i para saber qual nome excluir -->
+            <button
+              class="btn btn-sm btn-outline-danger"
+              (click)="removerNome(i)"
+            >
+              Remover
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

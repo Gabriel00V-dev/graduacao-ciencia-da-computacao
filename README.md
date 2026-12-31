@@ -54,8 +54,9 @@ Desenvolvimento web e APIs.
 |---|---|---|
 | [Site institucional](3-ano-2025/01-site-fabrica-de-bolos/) | Site estático de três páginas com HTML e CSS. | HTML, CSS |
 | [Avaliação de bolos](3-ano-2025/02-avaliacao-de-bolos/) | Cadastro de usuário e avaliação de produtos com JavaScript puro. | HTML, CSS, JavaScript |
+| [Lista de nomes em Angular](3-ano-2025/03-angular-lista-de-nomes/) | Primeira aplicação com componentes e persistência no navegador. *(em publicação)* | Angular, TypeScript |
 
-**Publicação:** 196 de 356 arquivos.
+**Publicação:** 205 de 356 arquivos.
 <!-- INDICE:FIM -->
 
 ## Trabalhos da graduação em repositórios próprios
